@@ -70,6 +70,7 @@ export const projects = [
     subtitle: "Digital Services Platform",
     description:
       "A comprehensive digital services platform offering cutting-edge web solutions. Features email integration via Nodemailer, file uploads with Multer, smooth UI animations using Framer Motion — built on a fully scalable MERN architecture with Next.js.",
+    impact: "Helps businesses establish a professional digital presence with scalable web solutions.",
     techStack: ["MongoDB", "Express.js", "React.js", "Node.js", "Next.js", "Tailwind CSS", "Framer Motion", "Nodemailer", "Multer"],
     github: "https://github.com/vinay-kumar2/NextGenSphere",
     live: null,
@@ -79,6 +80,7 @@ export const projects = [
     subtitle: "AI-Powered Chatbot",
     description:
       "An intelligent AI chatbot designed to assist developers with technical tutorials and programming guidance. Powered by Google's Gemini API with a custom prompt engineering pipeline for accurate, context-aware technical responses.",
+    impact: "Streamlines developer learning by delivering instant, context-aware technical guidance.",
     techStack: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "Gemini API"],
     github: "https://github.com/vinay-kumar2/TechTutorialAssistant",
     live: null,

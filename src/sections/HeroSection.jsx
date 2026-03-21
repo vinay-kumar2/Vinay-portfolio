@@ -101,6 +101,18 @@ const HeroSection = () => {
           >
             Get In Touch
           </a>
+
+          {/* Tertiary – View Projects */}
+          <a
+            href="#projects"
+            onClick={(e) => {
+              e.preventDefault();
+              document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' });
+            }}
+            className="flex items-center gap-2 px-7 py-3.5 rounded-full text-teal-400 font-semibold hover:text-teal-300 hover:underline underline-offset-4 hover:-translate-y-1 transition-all duration-300"
+          >
+            View Projects →
+          </a>
         </motion.div>
 
         {/* Social Links */}

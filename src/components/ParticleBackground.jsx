@@ -70,9 +70,10 @@ const ParticleBackground = () => {
             number: {
                 density: {
                     enable: true,
-                    area: 800,
+                    area: 1200,
                 },
                 value: 60,
+                limit: 80,
             },
             opacity: {
                 value: 0.3,

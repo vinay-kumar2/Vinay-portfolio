@@ -28,6 +28,9 @@ const ContactSection = () => {
         <p className="text-xl text-gray-400 max-w-2xl">
           I'm currently open to new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!
         </p>
+        <p className="mt-4 text-sm text-teal-400/90 font-medium tracking-wide border border-teal-400/25 bg-teal-400/5 px-6 py-3 rounded-full backdrop-blur-sm">
+          ✦ Actively seeking Full-Stack (MERN) Internships &bull; Freelance &bull; Collaborations &nbsp;|&nbsp; <span className="text-emerald-300">Available from April 2026</span>
+        </p>
       </motion.div>
 
       <div className="grid grid-cols-1 md:grid-cols-5 gap-8 bg-white/5 backdrop-blur-xl border border-white/10 rounded-3xl overflow-hidden shadow-[0_20px_60px_-15px_rgba(0,0,0,0.5)]">

@@ -51,11 +51,11 @@ const skillCategories = [
   {
     title: "Core CS & Soft Skills",
     skills: [
-      { name: "Data Structures", icon: <FaCode className="text-purple-400" /> },
-      { name: "Algorithms", icon: <FaBrain className="text-pink-400" /> },
+      { name: "Data Structures & Algorithms", icon: <FaCode className="text-purple-400" /> },
       { name: "Problem Solving", icon: <FaBrain className="text-yellow-400" /> },
       { name: "Teamwork", icon: <FaUsers className="text-blue-300" /> },
       { name: "Communication", icon: <FaComments className="text-green-300" /> },
+      { name: "Adaptability", icon: <FaBrain className="text-pink-400" /> },
     ]
   }
 ];

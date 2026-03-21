@@ -1,35 +1,43 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FaCode, FaCloud, FaFlag, FaTimes, FaFilePdf } from 'react-icons/fa';
+import { FaCode, FaCloud, FaFlag, FaTimes } from 'react-icons/fa';
 
-import dsaCert from '../assets/certificates/Vinay_Kumar.pdf';
-import cloudCert from '../assets/certificates/cloud-computing.pdf';
-import ctfCert from '../assets/certificates/ctf-certificate.jpg';
+// PDFs — opened in modal
+import dsaCert    from '../assets/certificates/Vinay_Kumar.pdf';
+import cloudCert  from '../assets/certificates/cloud-computing.pdf';
+import ctfCert    from '../assets/certificates/ctf-certificate.jpg';
+
+// Thumbnail images — shown on card front
+import dsaThumb   from '../assets/certificates/dsa-cert-thumb.png';
+import cloudThumb from '../assets/certificates/cloud-cert-thumb.png';
 
 const certificates = [
   {
-    title: "Data Structures & Algorithms",
+    title:        "Data Structures & Algorithms",
     organization: "Cipher Schools",
-    date: "July 2025",
-    icon: <FaCode className="text-2xl text-teal-300" />,
-    image: dsaCert,
-    type: 'pdf'
+    date:         "July 2025",
+    icon:         <FaCode className="text-2xl text-teal-300" />,
+    thumbnail:    dsaThumb,
+    image:        dsaCert,
+    type:         'pdf'
   },
   {
-    title: "Cloud Computing",
+    title:        "Cloud Computing",
     organization: "NPTEL IIT Kharagpur",
-    date: "April 2025",
-    icon: <FaCloud className="text-2xl text-emerald-300" />,
-    image: cloudCert,
-    type: 'pdf'
+    date:         "April 2025",
+    icon:         <FaCloud className="text-2xl text-emerald-300" />,
+    thumbnail:    cloudThumb,
+    image:        cloudCert,
+    type:         'pdf'
   },
   {
-    title: "RCS Capture the Flag",
+    title:        "RCS Capture the Flag",
     organization: "Encrypt Edge",
-    date: "March 2025",
-    icon: <FaFlag className="text-2xl text-teal-400" />,
-    image: ctfCert,
-    type: 'image'
+    date:         "March 2025",
+    icon:         <FaFlag className="text-2xl text-teal-400" />,
+    thumbnail:    ctfCert,
+    image:        ctfCert,
+    type:         'image'
   }
 ];
 
@@ -86,18 +94,12 @@ const CertificatesSection = () => {
             <div className="w-full h-48 overflow-hidden relative">
               <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors duration-300 z-10"></div>
               
-              {cert.type === 'pdf' ? (
-                <div className="w-full h-full bg-teal-900/30 flex flex-col items-center justify-center text-teal-300 transform group-hover:scale-110 transition-transform duration-500">
-                  <FaFilePdf className="text-5xl mb-3 drop-shadow-md" />
-                  <span className="font-bold tracking-widest text-sm uppercase">PDF Document</span>
-                </div>
-              ) : (
-                <img 
-                  src={cert.image} 
-                  alt={cert.title} 
-                  className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
-                />
-              )}
+              {/* Always show an image thumbnail */}
+              <img
+                src={cert.thumbnail}
+                alt={cert.title}
+                className="w-full h-full object-cover object-top transform group-hover:scale-110 transition-transform duration-500"
+              />
 
               <div className="absolute top-4 right-4 z-20 w-10 h-10 rounded-xl bg-black/40 backdrop-blur-md flex items-center justify-center border border-white/10">
                 {cert.icon}
